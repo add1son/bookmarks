@@ -138,6 +138,7 @@
 ### Additional Repositories
 * [FLOSS Android Apps Tracker](https://gitlab.com/Primokorn/FLOSS_Android_apps) - Curated index monitoring free libre open-source software packages.
 * [Awesome Android Index](https://github.com/JStumpp/awesome-android) - Developer/Power-user meta curation list.
+* [The Web Is Free](https://www.thewebisfree.com/) - curated directory of the tools — no account, no tracking, no catch.
 
 ---
 
